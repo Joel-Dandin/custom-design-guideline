@@ -1,0 +1,11 @@
+{
+  "name": "Arcadia EV and Charging Colors",
+  "version": "1.0.0",
+  "tokens": {
+    "chargingBlue": { "hex": "#00D3FF", "oklch": "oklch(0.75 0.13 220)", "usage": "Charging status (fast)" },
+    "chargingGreen": { "hex": "#4CFF9A", "oklch": "oklch(0.80 0.15 155)", "usage": "Charging complete" },
+    "success": { "hex": "#00A870", "oklch": "oklch(0.48 0.12 162)", "usage": "Success confirmations" },
+    "warning": { "hex": "#FFB400", "oklch": "oklch(0.65 0.18 84)", "usage": "Warnings" },
+    "error": { "hex": "#D0021B", "oklch": "oklch(0.48 0.2 27)", "usage": "Errors / destructive" }
+  }
+}

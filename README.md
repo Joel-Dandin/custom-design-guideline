@@ -1,6 +1,6 @@
-# Arcadia Motors Design System
+# Arcadia Atelier + Automotive Domain
 
-A comprehensive, brand-first design system and styleguide for the fictional automotive company Arcadia Motors. Inspired by leading automotive guidelines, this system defines brand identity, design tokens, UI components, motion principles, and usage rules across digital and physical touchpoints.
+This repository now separates the premium, domain-agnostic design language (Arcadia Atelier) from automotive-specific guidance and examples. Use Atelier when you need a refined, reusable language; use the Automotive package for vehicle-specific content.
 
 ## Quick Start
 
@@ -10,10 +10,11 @@ A comprehensive, brand-first design system and styleguide for the fictional auto
 
 ## Contents
 
-- Basics: brand claim, colours, typography, layout structure, imagery, illustration, animation, motion branding, vehicle lettering.
-- UI: components (cards, buttons), states and accessibility, functional animation.
-- Tokens: colours, typography, spacing, motion, breakpoints, radii, shadows.
-- Machine-readable manifest: see `design-system.json` for locations and component metadata.
+- Premium design language: see `arcadia-atelier/`
+- Automotive domain package: see `domain/automotive/`
+- Shared docs: `docs/` (legacy unified docs)
+- Tokens: `tokens/` (shared scales)
+- UI integration: `shadcn-arcadia/` (Atelier). Automotive examples in `domain/automotive/examples/`.
 
 ## Serving the Demo
 
@@ -28,4 +29,8 @@ Then open http://localhost:8080.
 
 ## Machine-readable tokens
 
-Tools can consume tokens JSON files (e.g., `tokens/colors.json`) and the manifest (`design-system.json`) to generate consistent UI across apps. All colours follow accessibility guidance; motion respects reduced-motion preferences; components expose variants and required states.
+Tools can consume tokens JSON files (e.g., `tokens/colors.json`) and the manifest (`design-system.json`) to generate consistent UI across apps. EV/charging colours are available under the automotive domain: `domain/automotive/tokens/ev-colors.json`. All colours follow accessibility guidance; motion respects reduced-motion preferences; components expose variants and required states.
+
+## Navigation
+
+See `docs/index.md` for links to Atelier (premium, domain-agnostic) vs Automotive (domain) documentation.

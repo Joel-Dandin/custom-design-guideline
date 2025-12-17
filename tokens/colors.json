@@ -20,8 +20,7 @@
     "warning": "#FFB400",
     "error": "#D0021B"
   },
-  "charging": {
-    "neonBlue": "#00D3FF",
-    "neonGreen": "#4CFF9A"
+  "links": {
+    "automotiveEvColors": "domain/automotive/tokens/ev-colors.json"
   }
 }

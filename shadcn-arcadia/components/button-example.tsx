@@ -7,19 +7,13 @@ import { ArrowRight, Download } from "lucide-react"
 export function ArcadiaButtonExamples() {
   return (
     <div className="space-y-8 p-8">
-      {/* Primary Actions - Electric Azure */}
+      {/* Primary Actions - Electric Azure */
       <section>
         <h3 className="text-head-s mb-4">Primary Actions</h3>
         <div className="flex gap-4 flex-wrap">
-          <Button size="lg" className="rounded-sm">
-            Book Test Drive
-          </Button>
-          <Button size="default">
-            Configure Vehicle
-          </Button>
-          <Button size="sm">
-            Get Quote
-          </Button>
+          <Button size="lg" className="rounded-sm">Primary Call to Action</Button>
+          <Button size="default">Proceed</Button>
+          <Button size="sm">Continue</Button>
         </div>
       </section>
 
@@ -27,15 +21,9 @@ export function ArcadiaButtonExamples() {
       <section>
         <h3 className="text-head-s mb-4">Secondary Actions</h3>
         <div className="flex gap-4 flex-wrap">
-          <Button variant="secondary" size="lg" className="rounded-sm">
-            Learn More
-          </Button>
-          <Button variant="secondary">
-            View Specifications
-          </Button>
-          <Button variant="secondary" size="sm">
-            Compare Models
-          </Button>
+          <Button variant="secondary" size="lg" className="rounded-sm">Learn More</Button>
+          <Button variant="secondary">Details</Button>
+          <Button variant="secondary" size="sm">Compare</Button>
         </div>
       </section>
 
@@ -60,12 +48,12 @@ export function ArcadiaButtonExamples() {
         <h3 className="text-head-s mb-4">With Icons</h3>
         <div className="flex gap-4 flex-wrap">
           <Button>
-            Explore Models
+            Explore
             <ArrowRight className="ml-2 h-4 w-4" />
           </Button>
           <Button variant="secondary">
             <Download className="mr-2 h-4 w-4" />
-            Download Brochure
+            Download
           </Button>
         </div>
       </section>
@@ -74,12 +62,8 @@ export function ArcadiaButtonExamples() {
       <section>
         <h3 className="text-head-s mb-4">Destructive Actions</h3>
         <div className="flex gap-4 flex-wrap">
-          <Button variant="destructive">
-            Cancel Order
-          </Button>
-          <Button variant="destructive" size="sm">
-            Delete Configuration
-          </Button>
+          <Button variant="destructive">Delete</Button>
+          <Button variant="destructive" size="sm">Remove Item</Button>
         </div>
       </section>
 

@@ -1,6 +1,6 @@
-# Arcadia Motors - shadcn/ui Integration
+# Arcadia Atelier - shadcn/ui Integration
 
-Complete integration package for transforming shadcn/ui to follow Arcadia Motors design guidelines with Electric Azure accents, precise typography, and automotive-grade quality.
+Complete integration package for transforming shadcn/ui to follow Arcadia Atelier (premium design language) with Electric Azure accents, precise typography, and refined motion. Automotive-specific examples are available separately under /domain/automotive.
 
 ## 🚀 Quick Start
 

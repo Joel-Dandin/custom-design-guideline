@@ -37,13 +37,13 @@ export function ArcadiaInputExamples() {
       <section className="space-y-4">
         <h3 className="text-head-s">With Icons</h3>
         <div className="space-y-2">
-          <Label htmlFor="search" className="text-body-m">Search Vehicles</Label>
+          <Label htmlFor="search" className="text-body-m">Search</Label>
           <div className="relative">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
             <Input 
               id="search"
               type="search"
-              placeholder="Model name, features..."
+              placeholder="Keywords..."
               className="pl-10 rounded-sm"
             />
           </div>
@@ -80,11 +80,11 @@ export function ArcadiaInputExamples() {
 
         {/* Success State */}
         <div className="space-y-2">
-          <Label htmlFor="success-input" className="text-body-m">VIN Number (Valid)</Label>
+          <Label htmlFor="success-input" className="text-body-m">Code (Valid)</Label>
           <Input 
             id="success-input"
             type="text"
-            value="WBA1234567890ABCD"
+            value="ABC123"
             className="rounded-sm border-green-500 focus-visible:ring-green-500"
             readOnly
           />
@@ -93,7 +93,7 @@ export function ArcadiaInputExamples() {
 
         {/* Disabled State */}
         <div className="space-y-2">
-          <Label htmlFor="disabled-input" className="text-body-m opacity-50">Delivery Date (Unavailable)</Label>
+          <Label htmlFor="disabled-input" className="text-body-m opacity-50">Field (Unavailable)</Label>
           <Input 
             id="disabled-input"
             type="text"

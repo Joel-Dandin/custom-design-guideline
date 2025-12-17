@@ -10,7 +10,7 @@ Arcadia’s imagery style is serene, precise, and human-centered. Photography em
 
 ## Subjects
 
-- Vehicles: focus on line quality, materials, and performance cues.
+- Products and environments: focus on material quality and clarity of form.
 - People: authentic, natural expression; no staged theatrics.
 - Contexts: real environments; avoid over-produced fantasy backdrops.
 

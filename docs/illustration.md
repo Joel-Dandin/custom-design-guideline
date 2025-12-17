@@ -15,11 +15,6 @@ Arcadia’s illustration style clarifies abstract concepts with a reduced visual
 - Up to three levels; background uses fewer details.
 - Horizontal or vertical cuts only; no diagonal slicing.
 
-## Vehicles
-
-- Generic silhouettes; never model-specific.
-- Fewer details in small sizes; clear signal features only.
-
 ## People
 
 - Reduced to essentials; natural gestures; avoid caricature.
