@@ -1,0 +1,121 @@
+/* Arcadia Motors Theme for shadcn/ui */
+
+@layer base {
+  :root {
+    /* Arcadia Brand Colors */
+    --background: oklch(0.97 0 0); /* Grey 100 */
+    --foreground: oklch(0.089 0 0); /* Grey 900 */
+    
+    /* Card & Popover */
+    --card: oklch(1 0 0); /* White */
+    --card-foreground: oklch(0.089 0 0); /* Grey 900 */
+    --popover: oklch(1 0 0); /* White */
+    --popover-foreground: oklch(0.089 0 0); /* Grey 900 */
+    
+    /* Primary (Electric Azure Accent) */
+    --primary: oklch(0.54 0.105 218); /* #007EA7 */
+    --primary-foreground: oklch(1 0 0); /* White */
+    
+    /* Secondary (Functional Grey) */
+    --secondary: oklch(0.92 0 0); /* Grey 200 */
+    --secondary-foreground: oklch(0.205 0 0); /* Grey 800 */
+    
+    /* Muted */
+    --muted: oklch(0.92 0 0); /* Grey 200 */
+    --muted-foreground: oklch(0.42 0 0); /* Grey 600 */
+    
+    /* Accent (Alternative to Primary) */
+    --accent: oklch(0.92 0 0); /* Grey 200 */
+    --accent-foreground: oklch(0.089 0 0); /* Grey 900 */
+    
+    /* Destructive (Signal Error) */
+    --destructive: oklch(0.48 0.2 27); /* #D0021B */
+    --destructive-foreground: oklch(1 0 0); /* White */
+    
+    /* Borders & Inputs */
+    --border: oklch(0.85 0 0); /* Grey 300 */
+    --input: oklch(0.85 0 0); /* Grey 300 */
+    --ring: oklch(0.54 0.105 218); /* Electric Azure */
+    
+    /* Chart Colors */
+    --chart-1: oklch(0.54 0.105 218); /* Electric Azure */
+    --chart-2: oklch(0.48 0.12 162); /* Signal Green */
+    --chart-3: oklch(0.65 0.18 84); /* Signal Warning */
+    --chart-4: oklch(0.48 0.2 27); /* Signal Error */
+    --chart-5: oklch(0.56 0 0); /* Grey 500 */
+    
+    /* Sidebar (if using) */
+    --sidebar: oklch(0.985 0 0); /* Light grey */
+    --sidebar-foreground: oklch(0.089 0 0); /* Grey 900 */
+    --sidebar-primary: oklch(0.54 0.105 218); /* Electric Azure */
+    --sidebar-primary-foreground: oklch(1 0 0); /* White */
+    --sidebar-accent: oklch(0.92 0 0); /* Grey 200 */
+    --sidebar-accent-foreground: oklch(0.089 0 0); /* Grey 900 */
+    --sidebar-border: oklch(0.85 0 0); /* Grey 300 */
+    --sidebar-ring: oklch(0.54 0.105 218); /* Electric Azure */
+    
+    /* Arcadia Radii */
+    --radius: 0.625rem; /* 10px - md */
+  }
+  
+  .dark {
+    /* Dark Mode: Inverted Arcadia Palette */
+    --background: oklch(0.089 0 0); /* Grey 900 */
+    --foreground: oklch(0.97 0 0); /* Grey 100 */
+    
+    --card: oklch(0.19 0 0); /* Grey 800 */
+    --card-foreground: oklch(0.97 0 0); /* Grey 100 */
+    --popover: oklch(0.19 0 0); /* Grey 800 */
+    --popover-foreground: oklch(0.97 0 0); /* Grey 100 */
+    
+    --primary: oklch(0.54 0.105 218); /* Electric Azure (same in dark) */
+    --primary-foreground: oklch(1 0 0); /* White */
+    
+    --secondary: oklch(0.165 0 0); /* Grey 800 */
+    --secondary-foreground: oklch(0.97 0 0); /* Grey 100 */
+    
+    --muted: oklch(0.165 0 0); /* Grey 800 */
+    --muted-foreground: oklch(0.71 0 0); /* Grey 400 */
+    
+    --accent: oklch(0.29 0 0); /* Grey 700 */
+    --accent-foreground: oklch(0.97 0 0); /* Grey 100 */
+    
+    --destructive: oklch(0.58 0.19 22); /* Lighter red for dark mode */
+    --destructive-foreground: oklch(1 0 0); /* White */
+    
+    --border: oklch(1 0 0 / 10%); /* Subtle border */
+    --input: oklch(1 0 0 / 15%); /* Subtle input border */
+    --ring: oklch(0.56 0 0); /* Grey 500 */
+    
+    --chart-1: oklch(0.54 0.105 218); /* Electric Azure */
+    --chart-2: oklch(0.60 0.17 162); /* Signal Green lighter */
+    --chart-3: oklch(0.77 0.19 70); /* Signal Warning lighter */
+    --chart-4: oklch(0.64 0.25 16); /* Signal Error lighter */
+    --chart-5: oklch(0.56 0 0); /* Grey 500 */
+    
+    --sidebar: oklch(0.19 0 0); /* Grey 800 */
+    --sidebar-foreground: oklch(0.97 0 0); /* Grey 100 */
+    --sidebar-primary: oklch(0.54 0.105 218); /* Electric Azure */
+    --sidebar-primary-foreground: oklch(1 0 0); /* White */
+    --sidebar-accent: oklch(0.165 0 0); /* Grey 800 */
+    --sidebar-accent-foreground: oklch(0.97 0 0); /* Grey 100 */
+    --sidebar-border: oklch(1 0 0 / 10%); /* Subtle */
+    --sidebar-ring: oklch(0.56 0 0); /* Grey 500 */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  }
+  
+  /* Arcadia Focus Ring */
+  :focus-visible {
+    outline: 2px solid oklch(0.54 0.105 218);
+    outline-offset: 2px;
+  }
+}
