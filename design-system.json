@@ -1,0 +1,53 @@
+{
+  "name": "Arcadia Motors Design System",
+  "version": "0.2.0",
+  "principles": ["reduced", "clear", "human-centric"],
+  "tokens": {
+    "colors": "tokens/colors.json",
+    "typography": "tokens/typography.json",
+    "spacing": "tokens/spacing.json",
+    "motion": "tokens/motion.json",
+    "breakpoints": "tokens/breakpoints.json",
+    "radii": "tokens/radii.json",
+    "shadows": "tokens/shadows.json"
+  },
+  "components": {
+    "button": {
+      "styles": "src/components/button.css",
+      "docs": "docs/components/button.md",
+      "variants": ["primary", "secondary", "tertiary"],
+      "states": ["default", "hover", "active", "disabled", "focus"],
+      "a11y": ["visible focus ring", "keyboard operable"]
+    },
+    "card": {
+      "styles": "src/components/card.css",
+      "docs": "docs/components/card.md",
+      "variants": ["interactive", "with-interactions", "background-image"],
+      "states": ["default", "hover", "disabled"],
+      "a11y": ["semantic structure", "contrast on image overlays"]
+    },
+    "input": {
+      "styles": "src/components/input.css",
+      "docs": "docs/components/input.md",
+      "states": ["default", "hover", "focus", "disabled", "error", "success"],
+      "a11y": ["label association", "clear error messaging"]
+    }
+  },
+  "docs": {
+    "introduction": "docs/introduction.md",
+    "brandClaim": "docs/brand-claim.md",
+    "colours": "docs/colours.md",
+    "typography": "docs/typography.md",
+    "layout": "docs/layout-structure.md",
+    "imagery": "docs/imagery.md",
+    "illustration": "docs/illustration.md",
+    "animation": "docs/animation.md",
+    "motionBranding": "docs/motion-branding.md",
+    "vehicleLettering": "docs/vehicle-lettering.md",
+    "accessibility": "docs/accessibility.md",
+    "iconography": "docs/iconography.md",
+    "writing": "docs/writing.md",
+    "elevation": "docs/elevation-shadows.md",
+    "radii": "docs/radii.md"
+  }
+}

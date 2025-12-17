@@ -12,7 +12,8 @@ A comprehensive, brand-first design system and styleguide for the fictional auto
 
 - Basics: brand claim, colours, typography, layout structure, imagery, illustration, animation, motion branding, vehicle lettering.
 - UI: components (cards, buttons), states and accessibility, functional animation.
-- Tokens: colours, typography, spacing, motion.
+- Tokens: colours, typography, spacing, motion, breakpoints, radii, shadows.
+- Machine-readable manifest: see `design-system.json` for locations and component metadata.
 
 ## Serving the Demo
 
@@ -24,3 +25,7 @@ python3 -m http.server 8080
 ```
 
 Then open http://localhost:8080.
+
+## Machine-readable tokens
+
+Tools can consume tokens JSON files (e.g., `tokens/colors.json`) and the manifest (`design-system.json`) to generate consistent UI across apps. All colours follow accessibility guidance; motion respects reduced-motion preferences; components expose variants and required states.
