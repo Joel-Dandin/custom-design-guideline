@@ -28,3 +28,8 @@ Arcadia’s illustration style clarifies abstract concepts with a reduced visual
 
 - Provide a manually tuned dark variant; avoid simple inversion.
 - Ensure smooth integration with surrounding background; small white accents prevent dazzling.
+
+## Production Playbook
+
+For step-by-step creation, export specs, and handoff:
+- See docs/assets/illustration-production-playbook.md

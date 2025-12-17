@@ -25,3 +25,13 @@ Arcadia’s imagery style is serene, precise, and human-centered. Photography em
 - No AI-generated composites that break realism.
 - No heavy filters, gradient overlays, or fake lens flares.
 - No cluttered scenes or obstructed branding.
+
+## Production Playbook
+
+For capture settings, retouching, and export sizes:
+- See docs/assets/photography-production-playbook.md
+
+## Requirements Checklist
+
+For mandatory criteria on any imagery used:
+- See docs/assets/imagery-requirements.md
