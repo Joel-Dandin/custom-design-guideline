@@ -29,9 +29,9 @@ Arcadia’s imagery style is serene, precise, and human-centered. Photography em
 ## Production Playbook
 
 For capture settings, retouching, and export sizes:
-- See docs/assets/photography-production-playbook.md
+- See [photography-production-playbook.md](../../02_assets/photography-production-playbook.md)
 
 ## Requirements Checklist
 
 For mandatory criteria on any imagery used:
-- See docs/assets/imagery-requirements.md
+- See [imagery-requirements.md](../../02_assets/imagery-requirements.md)

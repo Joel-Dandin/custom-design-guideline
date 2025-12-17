@@ -22,13 +22,13 @@ Then apply Arcadia customizations:
 
 ```bash
 # Copy Arcadia theme CSS
-cp shadcn-arcadia/arcadia-theme.css app/globals.css
+cp arcadia-theme.css app/globals.css
 
 # Copy Arcadia Tailwind config
-cp shadcn-arcadia/arcadia-tailwind.config.ts tailwind.config.ts
+cp arcadia-tailwind.config.ts tailwind.config.ts
 
 # Or use the preset components.json
-cp shadcn-arcadia/components.json components.json
+cp components.json components.json
 ```
 
 ### Option 2: Import Arcadia Theme into Existing Project
@@ -47,29 +47,7 @@ cp shadcn-arcadia/components.json components.json
 - `components/` — Component style overrides for button, card, input
 - `tokens/` — Design tokens compatible with shadcn structure
 
-## Arcadia Design Principles Applied
-
-- **Reduced**: calm composition, minimal visual noise
-- **Clear**: confident hierarchy, legible type
-- **Human-Centric**: intuitive interactions, inclusive access
-
-## Integration Details
-
-### Colors
-- Accent: Electric Azure (#007EA7)
-- Neutrals: Polar White, Charcoal Black, functional greys
-- Signals: success, warning, error
-
-### Typography
-- Primary: Inter (system font stack fallback)
-- Scale: modular with precise tracking
-
-### Motion
-- Durations: 120ms (micro) to 480ms (view)
-- Easing: cubic-bezier(0.1, 0, 0, 1) for entrances
-
-### Radii
-- sm: 6px, md: 10px, lg: 14px
+See [COLOR_REFERENCE.md](COLOR_REFERENCE.md) for details.
 
 ## Usage
 
@@ -83,6 +61,4 @@ After setup, shadcn components will automatically use Arcadia tokens. For custom
 </div>
 ```
 
-## Documentation
-
-See `../docs/` for full Arcadia design guidelines.
+See our complete design system documentation for full guidelines.

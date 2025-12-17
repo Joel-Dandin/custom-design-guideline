@@ -27,4 +27,4 @@ Arcadia’s illustration style clarifies abstract concepts with a reduced visual
 ## Production Playbook
 
 For step-by-step creation, export specs, and handoff:
-- See docs/assets/illustration-production-playbook.md
+- See [illustration-production-playbook.md](../../02_assets/illustration-production-playbook.md)

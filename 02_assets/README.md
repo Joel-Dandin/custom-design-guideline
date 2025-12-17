@@ -21,6 +21,6 @@ Central hub for creating, exporting, and handing off all media assets used in Ar
 5. Upload to DAM with required metadata.
 
 ## Related Design Docs
-- See overarching principles in ../imagery.md and ../illustration.md.
-- See motion principles in ../animation.md and ../motion-branding.md.
+- See overarching principles in [08_imagery.md](../01_foundations/08_imagery.md) and [07_illustration.md](../01_foundations/07_illustration.md).
+- See motion principles in [06_motion.md](../01_foundations/06_motion.md).
 

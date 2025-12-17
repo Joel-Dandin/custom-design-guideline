@@ -19,8 +19,5 @@
     "success": "#00A870",
     "warning": "#FFB400",
     "error": "#D0021B"
-  },
-  "links": {
-    "automotiveEvColors": "domain/automotive/tokens/ev-colors.json"
   }
 }

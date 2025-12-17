@@ -1,53 +1,46 @@
 {
-  "name": "Arcadia Motors Design System",
-  "version": "0.2.0",
-  "principles": ["reduced", "clear", "human-centric"],
-  "tokens": {
-    "colors": "tokens/colors.json",
-    "typography": "tokens/typography.json",
-    "spacing": "tokens/spacing.json",
-    "motion": "tokens/motion.json",
-    "breakpoints": "tokens/breakpoints.json",
-    "radii": "tokens/radii.json",
-    "shadows": "tokens/shadows.json"
+  "name": "Arcadia Atelier Design System Documentation",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "structure": {
+    "principles": "00_principles/",
+    "foundations": "01_foundations/",
+    "assets": "02_assets/",
+    "components": "03_components/",
+    "domains": "04_domains/",
+    "specs_and_tokens": "05_specs_and_tokens/",
+    "accessibility": "06_accessibility/"
+  },
+  "specs_and_tokens": {
+    "tokens": {
+      "colors": "05_specs_and_tokens/tokens/colors.json",
+      "typography": "05_specs_and_tokens/tokens/typography.json",
+      "spacing": "05_specs_and_tokens/tokens/spacing.json",
+      "motion": "05_specs_and_tokens/tokens/motion.json",
+      "breakpoints": "05_specs_and_tokens/tokens/breakpoints.json",
+      "radii": "05_specs_and_tokens/tokens/radii.json",
+      "shadows": "05_specs_and_tokens/tokens/shadows.json",
+      "ev_colors": "05_specs_and_tokens/tokens/ev-colors.json"
+    },
+    "ai_inputs": "05_specs_and_tokens/ai-inputs/"
   },
   "components": {
     "button": {
-      "styles": "src/components/button.css",
-      "docs": "docs/components/button.md",
+      "docs": "03_components/button.md",
       "variants": ["primary", "secondary", "tertiary"],
       "states": ["default", "hover", "active", "disabled", "focus"],
       "a11y": ["visible focus ring", "keyboard operable"]
     },
     "card": {
-      "styles": "src/components/card.css",
-      "docs": "docs/components/card.md",
+      "docs": "03_components/card.md",
       "variants": ["interactive", "with-interactions", "background-image"],
       "states": ["default", "hover", "disabled"],
       "a11y": ["semantic structure", "contrast on image overlays"]
     },
     "input": {
-      "styles": "src/components/input.css",
-      "docs": "docs/components/input.md",
+      "docs": "03_components/input.md",
       "states": ["default", "hover", "focus", "disabled", "error", "success"],
       "a11y": ["label association", "clear error messaging"]
     }
-  },
-  "docs": {
-    "introduction": "docs/introduction.md",
-    "brandClaim": "docs/brand-claim.md",
-    "colours": "docs/colours.md",
-    "typography": "docs/typography.md",
-    "layout": "docs/layout-structure.md",
-    "imagery": "docs/imagery.md",
-    "illustration": "docs/illustration.md",
-    "animation": "docs/animation.md",
-    "motionBranding": "docs/motion-branding.md",
-    "vehicleLettering": "domain/automotive/docs/vehicle-lettering.md",
-    "accessibility": "docs/accessibility.md",
-    "iconography": "docs/iconography.md",
-    "writing": "docs/writing.md",
-    "elevation": "docs/elevation-shadows.md",
-    "radii": "docs/radii.md"
   }
 }
