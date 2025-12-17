@@ -1,0 +1,10 @@
+{
+  "palettes": {
+    "arcadiaRed": { "accent": "#E01931" },
+    "auroraBlue": { "accent": "#1769FF" },
+    "verdantTeal": { "accent": "#00A896" },
+    "copper": { "accent": "#B45309" },
+    "indigoPulse": { "accent": "#5B5BD6" },
+    "emerald": { "accent": "#0EA5A8" }
+  }
+}

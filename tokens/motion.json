@@ -1,0 +1,14 @@
+{
+  "durations": {
+    "micro": 120,
+    "small": 180,
+    "medium": 240,
+    "large": 320,
+    "view": 480
+  },
+  "easing": {
+    "enter": "cubic-bezier(0.1, 0, 0, 1)",
+    "exit": "cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "stagger": 50
+}

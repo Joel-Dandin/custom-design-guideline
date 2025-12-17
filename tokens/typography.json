@@ -1,0 +1,17 @@
+{
+  "families": {
+    "primary": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif"
+  },
+  "scale": {
+    "displayXL": {"size": 56, "line": 64, "weight": 700, "tracking": -0.01},
+    "displayL": {"size": 48, "line": 56, "weight": 700, "tracking": -0.01},
+    "displayM": {"size": 36, "line": 44, "weight": 600, "tracking": -0.005},
+    "headlineL": {"size": 28, "line": 36, "weight": 600, "tracking": 0},
+    "headlineM": {"size": 24, "line": 32, "weight": 600, "tracking": 0},
+    "headlineS": {"size": 20, "line": 28, "weight": 600, "tracking": 0},
+    "bodyL": {"size": 18, "line": 28, "weight": 400, "tracking": 0},
+    "bodyM": {"size": 16, "line": 24, "weight": 400, "tracking": 0},
+    "bodyS": {"size": 14, "line": 20, "weight": 400, "tracking": 0},
+    "caption": {"size": 12, "line": 16, "weight": 400, "tracking": 0}
+  }
+}

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arcadia Motors Design System</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- <link rel="stylesheet" href="./../src/styles/core.css" />
+  <link rel="stylesheet" href="./../src/components/button.css" />
+  <link rel="stylesheet" href="./../src/components/card.css" /> -->
+  <style>
+    /* Arcadia Motors – Core Tokens as CSS variables */
+:root {
+  /* Colours */
+  --color-white: #FFFFFF;
+  --color-black: #0A0A0B;
+  --color-accent: #007EA7;
+  --grey-100: #F6F7F8;
+  --grey-200: #E9EBEE;
+  --grey-300: #D7DBE0;
+  --grey-400: #B8BEC6;
+  --grey-500: #9099A4;
+  --grey-600: #6A7480;
+  --grey-700: #4A525B;
+  --grey-800: #2F353B;
+  --grey-900: #171A1D;
+  --signal-success: #00A870;
+  --signal-warning: #FFB400;
+  --signal-error: #D0021B;
+  --charging-blue: #00D3FF;
+  --charging-green: #4CFF9A;
+
+  /* Typography */
+  --font-sans: Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  --size-disp-xl: 56px; --line-disp-xl: 64px; --weight-disp-xl: 700; --track-disp-xl: -0.01em;
+  --size-disp-l: 48px; --line-disp-l: 56px; --weight-disp-l: 700; --track-disp-l: -0.01em;
+  --size-disp-m: 36px; --line-disp-m: 44px; --weight-disp-m: 600; --track-disp-m: -0.005em;
+  --size-head-l: 28px; --line-head-l: 36px; --weight-head-l: 600;
+  --size-head-m: 24px; --line-head-m: 32px; --weight-head-m: 600;
+  --size-head-s: 20px; --line-head-s: 28px; --weight-head-s: 600;
+  --size-body-l: 18px; --line-body-l: 28px; --weight-body-l: 400;
+  --size-body-m: 16px; --line-body-m: 24px; --weight-body-m: 400;
+  --size-body-s: 14px; --line-body-s: 20px; --weight-body-s: 400;
+  --size-caption: 12px; --line-caption: 16px; --weight-caption: 400;
+
+  /* Spacing */
+  --space-4: 4px; --space-8: 8px; --space-12: 12px; --space-16: 16px; --space-24: 24px; --space-32: 32px; --space-48: 48px; --space-64: 64px;
+
+  /* Motion */
+  --dur-micro: 120ms; --dur-small: 180ms; --dur-medium: 240ms; --dur-large: 320ms; --dur-view: 480ms;
+  --ease-enter: cubic-bezier(0.1, 0, 0, 1);
+  --ease-exit: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* Theme: Dark */
+.theme-dark {
+  --color-white: #0A0A0B;
+  --color-black: #FFFFFF;
+  --grey-100: #171A1D;
+  --grey-200: #2F353B;
+  --grey-300: #4A525B;
+  --grey-400: #6A7480;
+  --grey-500: #9099A4;
+  --grey-600: #B8BEC6;
+  --grey-700: #D7DBE0;
+  --grey-800: #E9EBEE;
+  --grey-900: #F6F7F8;
+}
+
+/* Accent themes removed; Electric Azure is default. */
+
+/* Base Elements */
+html { font-family: var(--font-sans); }
+body {
+  margin: 0; color: var(--grey-900); background: var(--grey-100);
+  font-size: var(--size-body-m); line-height: var(--line-body-m);
+}
+.theme-dark body { color: var(--grey-100); background: var(--grey-900); }
+
+h1 { font-size: var(--size-disp-m); line-height: var(--line-disp-m); font-weight: var(--weight-disp-m); letter-spacing: var(--track-disp-m); margin: var(--space-24) 0 var(--space-16); }
+h2 { font-size: var(--size-head-l); line-height: var(--line-head-l); font-weight: var(--weight-head-l); margin: var(--space-24) 0 var(--space-12); }
+h3 { font-size: var(--size-head-m); line-height: var(--line-head-m); font-weight: var(--weight-head-m); margin: var(--space-16) 0 var(--space-8); }
+p { margin: var(--space-12) 0; }
+
+/* Focus Ring */
+:focus { outline: 2px solid var(--charging-blue); outline-offset: 2px; }
+/* Arcadia Card */
+.card {
+  display: flex; flex-direction: column; background: var(--color-white);
+  border-radius: 10px; overflow: hidden; border: 1px solid var(--grey-200);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+  transition: box-shadow var(--dur-small) var(--ease-enter), transform var(--dur-small) var(--ease-enter);
+}
+.card.interactive:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.12); transform: translateY(-1px); }
+
+.card__media { aspect-ratio: 16 / 9; background-size: cover; background-position: center; }
+.card__body { padding: var(--space-16); }
+.card__title { font-size: var(--size-head-m); line-height: var(--line-head-m); font-weight: var(--weight-head-m); margin-bottom: var(--space-8); }
+.card__summary { color: var(--grey-700); }
+.card__actions { display: flex; gap: var(--space-8); padding: var(--space-16); border-top: 1px solid var(--grey-200); }
+
+/* Darken background image up to 30% for readability */
+.card__media.overlay::after {
+  content: ""; display: block; position: relative; inset: 0; background: rgba(0,0,0,0.3);
+}
+
+/* Arcadia Button */
+.button {
+  display: inline-flex; align-items: center; justify-content: center;
+  height: 44px; padding: 0 var(--space-16);
+  border-radius: 6px; border: none; cursor: pointer;
+  font-weight: 600; color: var(--color-white);
+  background: var(--color-accent);
+  transition: transform var(--dur-small) var(--ease-enter), filter var(--dur-small) var(--ease-enter);
+}
+.button:hover { filter: brightness(1.05); }
+.button:active { transform: scale(0.98); }
+.button:disabled { opacity: 0.5; cursor: default; }
+
+.button.secondary { background: var(--grey-200); color: var(--grey-900); }
+.button.tertiary { background: transparent; color: var(--color-accent); text-decoration: none; }
+.button.tertiary:hover { text-decoration: underline; }
+
+.button .icon { margin-right: var(--space-8); display: inline-block; }
+
+/* Utilities */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 var(--space-16); }
+.grid { display: grid; gap: var(--space-16); }
+@media (min-width: 768px) { .grid-2 { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1024px) { .grid-3 { grid-template-columns: 1fr 1fr 1fr; } }
+
+
+    header { padding: var(--space-24) 0; border-bottom: 1px solid var(--grey-200); }
+    .token-swatch { width: 80px; height: 40px; border-radius: 6px; border: 1px solid var(--grey-200); }
+    .swatches { display: flex; gap: var(--space-12); flex-wrap: wrap; }
+    .toolbar { display:flex; gap: var(--space-12); align-items:center; flex-wrap:wrap; }
+    
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Arcadia Motors Design System</h1>
+      <p>Tokens, components, and motion for Arcadia interfaces.</p>
+      <div class="toolbar">
+        <button class="button" id="toggleTheme">Toggle Dark Theme</button>
+      </div>
+    </header>
+
+    <section>
+      <h2>Colour Tokens</h2>
+      <div class="swatches">
+        <div class="token-swatch" style="background: var(--color-white)"></div>
+        <div class="token-swatch" style="background: var(--color-black)"></div>
+        <div class="token-swatch" style="background: var(--color-accent)"></div>
+        <div class="token-swatch" style="background: var(--grey-200)"></div>
+        <div class="token-swatch" style="background: var(--signal-success)"></div>
+        <div class="token-swatch" style="background: var(--signal-warning)"></div>
+        <div class="token-swatch" style="background: var(--signal-error)"></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Buttons</h2>
+      <div style="display:flex; gap: var(--space-12)">
+        <button class="button"><span class="icon">🚗</span>Primary</button>
+        <button class="button secondary">Secondary</button>
+        <button class="button tertiary">Tertiary Link</button>
+        <button class="button" disabled>Disabled</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Cards</h2>
+      <div class="grid grid-3">
+        <a class="card interactive" href="#">
+          <div class="card__media" style="background-image:url('https://images.unsplash.com/photo-1449034446853-66c86144b0ad?q=80&w=1200&auto=format&fit=crop');"></div>
+          <div class="card__body">
+            <div class="card__title">Arcadia E-X Concept</div>
+            <div class="card__summary">A serene, electric performance experience engineered for clarity.</div>
+          </div>
+        </a>
+        <div class="card">
+          <div class="card__media overlay" style="background-image:url('https://images.unsplash.com/photo-1449034446853-66c86144b0ad?q=80&w=1200&auto=format&fit=crop');"></div>
+          <div class="card__body">
+            <div class="card__title">Crafted Materials</div>
+            <div class="card__summary">Material quality and precision details define Arcadia interiors.</div>
+          </div>
+          <div class="card__actions">
+            <button class="button">Learn more</button>
+            <button class="button secondary">Configure</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card__body">
+            <div class="card__title">Software Updates</div>
+            <div class="card__summary">Seamless digital enhancements delivered over the air.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const toggle = document.getElementById('toggleTheme');
+    toggle.addEventListener('click', () => {
+      const cls = document.documentElement.classList;
+      cls.toggle('theme-dark');
+    });
+
+    // Accent selector removed; Electric Azure is default.
+  </script>
+</body>
+</html>

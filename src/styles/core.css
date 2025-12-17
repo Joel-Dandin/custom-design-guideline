@@ -1,0 +1,81 @@
+/* Arcadia Motors – Core Tokens as CSS variables */
+:root {
+  /* Colours */
+  --color-white: #FFFFFF;
+  --color-black: #0A0A0B;
+  --color-accent: #007EA7;
+  --grey-100: #F6F7F8;
+  --grey-200: #E9EBEE;
+  --grey-300: #D7DBE0;
+  --grey-400: #B8BEC6;
+  --grey-500: #9099A4;
+  --grey-600: #6A7480;
+  --grey-700: #4A525B;
+  --grey-800: #2F353B;
+  --grey-900: #171A1D;
+  --signal-success: #00A870;
+  --signal-warning: #FFB400;
+  --signal-error: #D0021B;
+  --charging-blue: #00D3FF;
+  --charging-green: #4CFF9A;
+
+  /* Typography */
+  --font-sans: Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  --size-disp-xl: 56px; --line-disp-xl: 64px; --weight-disp-xl: 700; --track-disp-xl: -0.01em;
+  --size-disp-l: 48px; --line-disp-l: 56px; --weight-disp-l: 700; --track-disp-l: -0.01em;
+  --size-disp-m: 36px; --line-disp-m: 44px; --weight-disp-m: 600; --track-disp-m: -0.005em;
+  --size-head-l: 28px; --line-head-l: 36px; --weight-head-l: 600;
+  --size-head-m: 24px; --line-head-m: 32px; --weight-head-m: 600;
+  --size-head-s: 20px; --line-head-s: 28px; --weight-head-s: 600;
+  --size-body-l: 18px; --line-body-l: 28px; --weight-body-l: 400;
+  --size-body-m: 16px; --line-body-m: 24px; --weight-body-m: 400;
+  --size-body-s: 14px; --line-body-s: 20px; --weight-body-s: 400;
+  --size-caption: 12px; --line-caption: 16px; --weight-caption: 400;
+
+  /* Spacing */
+  --space-4: 4px; --space-8: 8px; --space-12: 12px; --space-16: 16px; --space-24: 24px; --space-32: 32px; --space-48: 48px; --space-64: 64px;
+
+  /* Motion */
+  --dur-micro: 120ms; --dur-small: 180ms; --dur-medium: 240ms; --dur-large: 320ms; --dur-view: 480ms;
+  --ease-enter: cubic-bezier(0.1, 0, 0, 1);
+  --ease-exit: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* Theme: Dark */
+.theme-dark {
+  --color-white: #0A0A0B;
+  --color-black: #FFFFFF;
+  --grey-100: #171A1D;
+  --grey-200: #2F353B;
+  --grey-300: #4A525B;
+  --grey-400: #6A7480;
+  --grey-500: #9099A4;
+  --grey-600: #B8BEC6;
+  --grey-700: #D7DBE0;
+  --grey-800: #E9EBEE;
+  --grey-900: #F6F7F8;
+}
+
+/* Accent themes removed; Electric Azure is the default accent. */
+
+/* Base Elements */
+html { font-family: var(--font-sans); }
+body {
+  margin: 0; color: var(--grey-900); background: var(--grey-100);
+  font-size: var(--size-body-m); line-height: var(--line-body-m);
+}
+.theme-dark body { color: var(--grey-100); background: var(--grey-900); }
+
+h1 { font-size: var(--size-disp-m); line-height: var(--line-disp-m); font-weight: var(--weight-disp-m); letter-spacing: var(--track-disp-m); margin: var(--space-24) 0 var(--space-16); }
+h2 { font-size: var(--size-head-l); line-height: var(--line-head-l); font-weight: var(--weight-head-l); margin: var(--space-24) 0 var(--space-12); }
+h3 { font-size: var(--size-head-m); line-height: var(--line-head-m); font-weight: var(--weight-head-m); margin: var(--space-16) 0 var(--space-8); }
+p { margin: var(--space-12) 0; }
+
+/* Focus Ring */
+:focus { outline: 2px solid var(--charging-blue); outline-offset: 2px; }
+
+/* Utilities */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 var(--space-16); }
+.grid { display: grid; gap: var(--space-16); }
+@media (min-width: 768px) { .grid-2 { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1024px) { .grid-3 { grid-template-columns: 1fr 1fr 1fr; } }

@@ -1,0 +1,19 @@
+/* Arcadia Card */
+.card {
+  display: flex; flex-direction: column; background: var(--color-white);
+  border-radius: 10px; overflow: hidden; border: 1px solid var(--grey-200);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+  transition: box-shadow var(--dur-small) var(--ease-enter), transform var(--dur-small) var(--ease-enter);
+}
+.card.interactive:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.12); transform: translateY(-1px); }
+
+.card__media { aspect-ratio: 16 / 9; background-size: cover; background-position: center; }
+.card__body { padding: var(--space-16); }
+.card__title { font-size: var(--size-head-m); line-height: var(--line-head-m); font-weight: var(--weight-head-m); margin-bottom: var(--space-8); }
+.card__summary { color: var(--grey-700); }
+.card__actions { display: flex; gap: var(--space-8); padding: var(--space-16); border-top: 1px solid var(--grey-200); }
+
+/* Darken background image up to 30% for readability */
+.card__media.overlay::after {
+  content: ""; display: block; position: relative; inset: 0; background: rgba(0,0,0,0.3);
+}

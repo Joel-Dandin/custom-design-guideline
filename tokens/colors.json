@@ -1,0 +1,27 @@
+{
+  "brand": {
+    "white": "#FFFFFF",
+    "black": "#0A0A0B",
+    "accent": "#007EA7"
+  },
+  "greys": {
+    "100": "#F6F7F8",
+    "200": "#E9EBEE",
+    "300": "#D7DBE0",
+    "400": "#B8BEC6",
+    "500": "#9099A4",
+    "600": "#6A7480",
+    "700": "#4A525B",
+    "800": "#2F353B",
+    "900": "#171A1D"
+  },
+  "signals": {
+    "success": "#00A870",
+    "warning": "#FFB400",
+    "error": "#D0021B"
+  },
+  "charging": {
+    "neonBlue": "#00D3FF",
+    "neonGreen": "#4CFF9A"
+  }
+}

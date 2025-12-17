@@ -1,0 +1,18 @@
+/* Arcadia Button */
+.button {
+  display: inline-flex; align-items: center; justify-content: center;
+  height: 44px; padding: 0 var(--space-16);
+  border-radius: 6px; border: none; cursor: pointer;
+  font-weight: 600; color: var(--color-white);
+  background: var(--color-accent);
+  transition: transform var(--dur-small) var(--ease-enter), filter var(--dur-small) var(--ease-enter);
+}
+.button:hover { filter: brightness(1.05); }
+.button:active { transform: scale(0.98); }
+.button:disabled { opacity: 0.5; cursor: default; }
+
+.button.secondary { background: var(--grey-200); color: var(--grey-900); }
+.button.tertiary { background: transparent; color: var(--color-accent); text-decoration: none; }
+.button.tertiary:hover { text-decoration: underline; }
+
+.button .icon { margin-right: var(--space-8); display: inline-block; }
