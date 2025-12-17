@@ -15,7 +15,6 @@ This documentation is now organized into a premium, domain-agnostic design langu
 - Automotive Imagery: ../domain/automotive/docs/imagery-automotive.md
 - Vehicle Lettering: ../domain/automotive/docs/vehicle-lettering.md
 - EV/Charging Tokens: ../domain/automotive/tokens/ev-colors.json
-- UI Examples (Automotive): ../domain/automotive/examples/
 
 ## Existing General Docs
 - Colours: colours.md

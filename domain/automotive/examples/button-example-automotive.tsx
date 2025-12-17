@@ -1,3 +1,5 @@
+// Removed: Automotive example component file cleaned from workspace as requested.
+export {}
 // Automotive Button Examples (Domain)
 // Automotive-specific button labels
 

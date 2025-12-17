@@ -43,7 +43,7 @@
     "illustration": "docs/illustration.md",
     "animation": "docs/animation.md",
     "motionBranding": "docs/motion-branding.md",
-    "vehicleLettering": "docs/vehicle-lettering.md",
+    "vehicleLettering": "domain/automotive/docs/vehicle-lettering.md",
     "accessibility": "docs/accessibility.md",
     "iconography": "docs/iconography.md",
     "writing": "docs/writing.md",

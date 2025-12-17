@@ -1,3 +1,5 @@
+// Removed: Automotive example component file cleaned from workspace as requested.
+export {}
 // Automotive Card Examples (Domain)
 // Automotive-specific showcases
 
