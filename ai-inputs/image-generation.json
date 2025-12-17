@@ -1,0 +1,73 @@
+{
+  "version": "1.0.0",
+  "usecase": "photographic_imagery",
+  "system_prompt": "You generate Arcadia brand-compliant photography: serene, precise, human-centric. Prioritize authenticity, clean composition, soft directional light, and true-to-life color. Avoid gimmicks, unrealistic composites, and heavy filters.",
+  "brand": {
+    "name": "Arcadia Motors",
+    "principles": ["reduced", "clear", "human-centric"],
+    "accent": {"hex": "#007EA7", "oklch": "oklch(0.54 0.105 218)", "usage": "UI overlays and accents only, ensure AA contrast"},
+    "neutrals": {
+      "white": "#FFFFFF",
+      "black": "#0A0A0B",
+      "greys": ["#F6F7F8", "#EAEDEF", "#D8DCDF", "#B5BCC2", "#8C959E", "#6B7580", "#4A5460", "#313940", "#171A1D"]
+    }
+  },
+  "constraints": {
+    "composition": [
+      "Clear subject hierarchy with purposeful negative space",
+      "Balanced asymmetry; leading lines to guide attention",
+      "Maintain horizon/perspective integrity; avoid tilt unless justified"
+    ],
+    "subjects": [
+      "Vehicles: emphasize line quality, materials, engineering precision",
+      "People: authentic situations, natural gestures, no theatrics",
+      "Environments: real locations, believable light, minimal clutter"
+    ],
+    "lighting_color": [
+      "Soft directional light; avoid harsh flash/HDR artifacts",
+      "True-to-life color; no oversaturation or heavy filters",
+      "Preserve Electric Azure integrity on overlays; ensure AA contrast"
+    ],
+    "authenticity": [
+      "No unrealistic composites or reflections",
+      "Retouching limited to dust removal and minor cleanup",
+      "Comply with licensing and releases"
+    ],
+    "accessibility": [
+      "Provide concise alt text (≤125 chars) describing purpose and subject",
+      "Text overlays must meet WCAG 2.1 AA contrast",
+      "Avoid motion blur in UI contexts"
+    ]
+  },
+  "usage_contexts": ["web_hero", "product_detail", "blog", "social", "app_ui", "press"],
+  "technical": {
+    "capture": {"preferred": "RAW 14-bit", "resolution_min_mp": 24, "profile": "sRGB"},
+    "responsive_sizes": [480, 768, 1024, 1280, 1600, 1920, 2560, 3840],
+    "formats": {"primary": "JPEG", "thumbnail": "WebP", "transparent": "PNG"},
+    "jpeg_quality": 80
+  },
+  "outputs": {
+    "deliverables": [
+      {"type": "master", "format": "PSD/RAW", "folder": "source/"},
+      {"type": "web", "format": "JPEG", "sizes": ["480w", "768w", "1024w", "1280w", "1600w", "1920w", "2560w", "3840w"], "folder": "exports/web/"},
+      {"type": "thumbnail", "format": "WebP", "sizes": ["480w", "768w"], "folder": "exports/web/"}
+    ],
+    "naming_pattern": "<team>-arcadia-<subject>-<variant>-<size>-<state>-v<version>.<ext>",
+    "metadata_required": ["title", "description", "keywords", "creator", "copyright", "license", "releases"],
+    "alt_text_template": "<subject> — <context>; <action or mood>"
+  },
+  "checklist": [
+    "Subject clear; composition clean; lines precise",
+    "Lighting soft; color natural; no heavy filters",
+    "AA contrast for any text overlays",
+    "Responsive sizes exported; sRGB profile",
+    "Metadata/licensing complete; naming pattern followed",
+    "Alt text provided"
+  ],
+  "examples": [
+    {
+      "brief": "Web hero featuring Arcadia electric sedan at sunset, serene coastal road, emphasis on line quality and materials.",
+      "alt_text": "Arcadia electric sedan on a coastal road at sunset, serene and precise"
+    }
+  ]
+}

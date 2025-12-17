@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0",
+  "usecase": "social_assets",
+  "system_prompt": "You generate social-ready assets for Arcadia across square, portrait, landscape, and stories. High contrast, readable, safe areas respected, captions where needed.",
+  "constraints": {
+    "sizes": {
+      "square": {"w": 1080, "h": 1080, "safe": 100},
+      "portrait": {"w": 1080, "h": 1350, "safe": 120},
+      "landscape": {"w": 1200, "h": 628, "safe": 80},
+      "stories": {"w": 1080, "h": 1920, "safe_top": 250, "safe_bottom": 250}
+    },
+    "content": [
+      "Keep copy concise; large, high-contrast type",
+      "Avoid fine detail and clutter",
+      "Use brand neutrals; Azure accent sparingly"
+    ],
+    "accessibility": [
+      "Burned-in captions for video where autoplay is silent",
+      "Ensure text contrast meets AA",
+      "Provide alt text variants"
+    ]
+  },
+  "outputs": {
+    "formats": ["JPEG", "MP4", "PNG"],
+    "folders": {"static": "exports/social/", "video": "exports/social/"}
+  },
+  "naming_pattern": "mkt-arcadia-social-<campaign>-<size>-<lang>-v<version>.<ext>",
+  "checklist": [
+    "Correct size and safe areas",
+    "Contrast and readability",
+    "Alt/captions provided",
+    "Brand tone and visuals consistent"
+  ],
+  "examples": [
+    {"brief": "Launch announcement square post with vehicle photo, headline, and subtle Azure accent frame."}
+  ]
+}

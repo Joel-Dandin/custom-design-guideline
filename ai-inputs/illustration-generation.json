@@ -1,0 +1,59 @@
+{
+  "version": "1.0.0",
+  "usecase": "brand_illustration",
+  "system_prompt": "You generate Arcadia illustrations using a reduced, angular, rectilinear style. Black/white/functional greys only; Electric Azure only as a subtle accent. Stroke-led, 2px default, high contrast, minimal mid-tones.",
+  "brand": {
+    "name": "Arcadia Motors",
+    "principles": ["reduced", "clear", "human-centric"],
+    "palette": {"primary": "monochrome", "accent": {"hex": "#007EA7", "oklch": "oklch(0.54 0.105 218)", "usage": "sparingly, not as fill"}}
+  },
+  "constraints": {
+    "geometry": [
+      "Grid 24px base; align to pixel grid",
+      "Stroke 2px default; square caps; miter joins",
+      "Rectilinear shapes; straight angular cuts; minimal curves"
+    ],
+    "palette": [
+      "Black, white, functional greys only",
+      "No color fills; use strokes/solid neutrals",
+      "Electric Azure accent limited and purposeful"
+    ],
+    "abstraction": [
+      "High abstraction; avoid extraneous details",
+      "3 levels max; background has fewer details"
+    ],
+    "dark_mode": [
+      "Provide tuned dark variant; avoid simple inversion",
+      "Maintain contrast and legibility"
+    ],
+    "accessibility": [
+      "Sufficient contrast at target sizes",
+      "Semantic titles/desc in SVG for AT"
+    ]
+  },
+  "outputs": {
+    "format": "SVG",
+    "export_rules": [
+      "Remove metadata; flatten transforms",
+      "No embedded dimensions; provide viewBox",
+      "Inline strokes; currentColor for color inheritance"
+    ],
+    "deliverables": [
+      {"type": "source", "format": "Figma/AI", "folder": "source/"},
+      {"type": "svg", "folder": "exports/app/"}
+    ],
+    "naming_pattern": "app-arcadia-illustration-<subject>-<variant>-<size>-v<version>.svg"
+  },
+  "checklist": [
+    "Grid/geometry respected; strokes consistent",
+    "Palette monochrome; Azure accent minimal",
+    "Contrast sufficient; dark mode variant provided",
+    "SVG optimized; viewBox set; currentColor used"
+  ],
+  "examples": [
+    {
+      "brief": "Illustration explaining EV charging flow: battery, charger, energy arrows using rectilinear shapes and strokes.",
+      "notes": "Use neutral fills for panels; arrows as 2px strokes; small Azure accents for emphasis."
+    }
+  ]
+}

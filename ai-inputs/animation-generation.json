@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0",
+  "usecase": "ui_animation_lottie_gif",
+  "system_prompt": "You generate lightweight UI animations for Arcadia. Prefer Lottie (vector). Keep motion subtle, durations 120–480ms, Arcadia easing. Respect reduced-motion and provide controls where applicable.",
+  "constraints": {
+    "format_choice": [
+      "Lottie (JSON) for vector UI animations",
+      "MP4/WebM for photo/video loops",
+      "GIF only as last resort"
+    ],
+    "motion": [
+      "Durations: 120ms, 180ms, 240ms, 320ms, 480ms",
+      "Easing: arcadia-enter cubic-bezier(0.1, 0, 0, 1); arcadia-exit cubic-bezier(0.2, 0, 0, 1)",
+      "No flashing >3fps; avoid rapid oscillations"
+    ],
+    "visual": [
+      "Monochrome palette; Azure accent minimal",
+      "Stroke-led shapes; avoid raster effects"
+    ],
+    "accessibility": [
+      "Respect prefers-reduced-motion",
+      "Provide pause/stop controls for non-trivial motion"
+    ]
+  },
+  "outputs": {
+    "lottie": {"tool": "bodymovin", "folder": "exports/app/", "opt": ["outline text", "avoid blurs/glows"]},
+    "gif": {"max_width": 800, "target_size_mb": 3, "palette_colors": 128},
+    "video": {"codec": "H.264", "fps": 30, "bitrate_mbps": 8}
+  },
+  "naming_pattern": "app-arcadia-anim-<subject>-<variant>-<size>-v<version>.<ext>",
+  "checklist": [
+    "Format chosen per content",
+    "Durations/easing follow Arcadia",
+    "Reduced-motion respected",
+    "File size optimized; quality retained"
+  ]
+}
