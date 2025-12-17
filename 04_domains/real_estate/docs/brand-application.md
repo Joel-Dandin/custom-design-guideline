@@ -1,4 +1,3 @@
-```markdown
 # Brand Application
 
 This document outlines how to apply the Arcadia brand to real estate projects, ensuring consistency while allowing for the unique identity of each property.

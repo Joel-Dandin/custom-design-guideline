@@ -19,6 +19,6 @@ Automotive adaptation of Arcadia imagery with vehicle-specific requirements.
 - Model/property releases; location permissions for shoots.
 
 ## References
-- Core principles: ../../docs/imagery.md
-- Requirements: ../../docs/assets/imagery-requirements.md
-- Photography playbook: ../../docs/assets/photography-production-playbook.md
+- Core principles: [08_imagery.md](../../../01_foundations/08_imagery.md)
+- Requirements: [imagery-requirements.md](../../../02_assets/imagery-requirements.md)
+- Photography playbook: [photography-production-playbook.md](../../../02_assets/photography-production-playbook.md)

@@ -1,4 +1,3 @@
-```markdown
 # Copywriting Guidelines
 
 The tone of voice for Arcadia's real estate content should be aspirational yet accessible, sophisticated but not exclusionary.

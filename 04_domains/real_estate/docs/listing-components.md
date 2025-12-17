@@ -1,4 +1,3 @@
-```markdown
 # Listing Components
 
 This section defines the UI components used to present property listings across Arcadia's digital platforms.

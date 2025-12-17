@@ -1,4 +1,3 @@
-```markdown
 # Property Imagery
 
 Imagery is a critical component of real estate marketing. These guidelines ensure that all property photography and videography aligns with the Arcadia brand's emphasis on clarity, quality, and human-centered design.
